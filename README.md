@@ -62,19 +62,28 @@ Refer `queries.sql`.
 - Vehicles 1:N Bookings  
 - Foreign keys: Bookings.user_id → Users.user_id, Bookings.vehicle_id → Vehicles.vehicle_id  
 - Enum values: role = (Customer, Admin), status = (available, rented, pending, completed, confirmed, maintenance)  
-- ERD Link: [Lucidchart Public Link](YOUR_ERD_LINK_HERE)
+- ERD Link: [drawsql Public Link](https://drawsql.app/teams/astra-mathews/diagrams/vehicle-rental-system)
 
 ---
 
 ## Submission
-- **GitHub Repository**: [Your GitHub Repo Link](YOUR_REPO_LINK)  
+- **GitHub Repository**: [Your GitHub Repo Link](https://github.com/Siiwowowow/B6-A-3-sql)  
   Contains `queries.sql` and `README.md`.
-- **Viva Video**: [YouTube/Google Drive Link](YOUR_VIDEO_LINK)  
+- **Viva Video**: [YouTube/Google Drive Link](https://drive.google.com/file/d/17JTKJiIGUQeMqr13bh9DKBgT3TWkBadj/view?usp=sharing)
+  
+Part 3: Theory Questions (Viva Practice - Progress, Not Perfection)
+Note: Answer the questions in your own words and record them on camera in Bengali or English. Spend about two minutes on each question.
 
----
+"This video is a safe space to practice - confidence grows every time you speak."
 
-## Viva Tips
-- Foreign key, primary key, joins explain করার জন্য simple examples দেখাও।  
-- WHERE filter rows, HAVING filter groups।  
-- INNER JOIN = matched only, LEFT JOIN = all left + matched.  
-- Confidence & simplicity হলো key.
+Question 1
+What is a foreign key and why is it important in relational databases?
+
+Question 2
+What is the difference between WHERE and HAVING clauses in SQL?
+
+Question 3
+What is a primary key and what are its characteristics?
+
+Question 4
+What is the difference between INNER JOIN and LEFT JOIN in SQL?
